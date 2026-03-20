@@ -1,0 +1,15 @@
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+       http://www.springframework.org/schema/beans
+       http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- Constructor Injection -->
+    <bean id="student" class="com.student.model.Student">
+        <constructor-arg value="101"/>
+        <constructor-arg value="Pooja"/>
+        <constructor-arg value="Java"/>
+        <constructor-arg value="3"/>
+    </bean>
+
+</beans>
